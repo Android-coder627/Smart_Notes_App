@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SmartNotes</string>
+    <string name="todo">TODO</string>
+    <string name="smart_notes">Smart Notes</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="add_edit_note">Add / Edit Note</string>
+    <string name="title">Title</string>
+    <string name="save_note">Save Note</string>
+</resources>
